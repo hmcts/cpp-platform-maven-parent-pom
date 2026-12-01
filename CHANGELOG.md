@@ -5,6 +5,13 @@ on [Keep a CHANGELOG](http://keepachangelog.com/). This project adheres to
 
 ## [Unreleased]
 
+## [25.104.7] - 2026-12-01
+### Fixed
+- Update `require-latest-versions-enforcer-rule` to 25.104.1, its first Java 25 release. The latest-version enforcer
+  rules (MoJ interfaces, core domain, service parent pom) now compare only with releases on the same major (Java)
+  version, so a release on the other Java line no longer counts as the latest
+  ([PEG-3754](https://hmcts.atlassian.net/browse/PEG-3754))
+
 ## [25.104.6] - 2026-11-26
 ### Added
 - Plugin management for `com.sun.xml.ws:jaxws-maven-plugin` 4.0.5, which generates Jakarta XML Web Services 4 code for
