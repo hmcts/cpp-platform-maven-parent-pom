@@ -5,7 +5,7 @@ on [Keep a CHANGELOG](http://keepachangelog.com/). This project adheres to
 
 ## [Unreleased]
 
-## [17.10.15] - 2026-11-30
+## [17.10.15-M1] - 2026-12-02
 ### Fixed
 - Update `require-latest-versions-enforcer-rule` to 17.0.2: the latest-version enforcer rules (MoJ interfaces, core
   domain, service parent pom) now compare only with releases on the same major (Java) version, so a Java 17 build is
