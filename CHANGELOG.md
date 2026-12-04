@@ -5,7 +5,7 @@ on [Keep a CHANGELOG](http://keepachangelog.com/). This project adheres to
 
 ## [Unreleased]
 
-## [25.104.7] - 2026-12-01
+## [25.104.7-M1] - 2026-12-04
 ### Fixed
 - Update `require-latest-versions-enforcer-rule` to 25.104.1, its first Java 25 release. The latest-version enforcer
   rules (MoJ interfaces, core domain, service parent pom) now compare only with releases on the same major (Java)
