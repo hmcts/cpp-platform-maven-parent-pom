@@ -5,7 +5,10 @@ on [Keep a CHANGELOG](http://keepachangelog.com/). This project adheres to
 
 ## [Unreleased]
 
-## [17.10.15] - 2026-12-14
+## [17.104.7] - 2026-12-14
+First release from `release/17.104.x`: Java 17 versions now follow the platform's 17.104.x numbering
+(previously 17.10.x).
+
 ### Fixed
 - Update `require-latest-versions-enforcer-rule` to 17.0.2: the latest-version enforcer rules (MoJ interfaces, core
   domain, service parent pom) now compare only with releases on the same major (Java) version, so a Java 17 build is
